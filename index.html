@@ -1,0 +1,138 @@
+<html>
+    <body>
+        <img src="imgs/logo.jpg" alt="">
+        <h1>Main Heading</h1>
+        <h2>Sub Heading</h2>
+        
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo nisi reiciendis dolorum<br> in soluta reprehenderit obcaecati dignissimos ducimus iste eos!</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim, saepe?</p>
+        <a href="https://www.google.com/">Visit google</a>
+        <h3 style="color:cadetblue;">Sample students Table</h3>
+
+        <table border="2"  style="border-collapse:collapse; width: 50%;">
+            <thead cellpadding="5" style="background-color:gainsboro">
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>City</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>yossef</td>
+                    <td>20</td>
+                    <td>Cairo</td>
+                </tr>
+                <tr>
+                    <td>Ali</td>
+                    <td>14</td>
+                    <td>Giza</td>
+                </tr>
+                <tr>
+                    <td>Osama</td>
+                    <td>30</td>
+                    <td>ALex</td>
+                </tr>
+            </tbody>
+        </table>
+<br>
+<br>
+        <form action="" autocomplete="on">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required name="name" placeholder="Enter your name">
+            <br>
+            <br>
+            <label for="user">UserName:</label>
+            <input type="text" id="user" required name="username" placeholder="Your username">
+            <br>
+            <br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" required name="email" placeholder="example@gmail.com">
+            <br>
+            <br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" required name="pass">
+            <br>
+            <br>
+            <label for="country">Country:</label>
+            <input type="text" id="country" required name="county" value="Egypt" style="color: brown;">
+            <br>
+            <br>
+            <label for="age">Age:</label>
+            <input type="number" id="age" required name="age">
+            <br>
+            <br>
+            <label for="birthday">Birthday:</label>
+            <input type="date" id="birthday" required name="birthday" >
+            <br>
+            <br>
+            <label for="file">Choose a file:</label>
+            <input type="file" id="file" required name="file">
+            <br>
+            <br>
+
+
+
+            <label for="c">choose your city:</label>
+            <select name="country" id="c" required>
+                <option value="1">Egypt</option>
+                <option value="2">Algeria</option>
+                <option value="3">Qatar</option>
+                <option value="4">Tunisia</option>
+            </select>
+
+            <br>
+            <br>
+
+            <label for="datalistinput">Favorite fruit:</label>
+            <input type="search" required name="fruit" list="list" id="datalistinput">
+            <datalist id="list" >
+                <option value="1">Apple</option>
+                <option value="3">Orange</option>
+                <option value="2">Banana</option>
+            </datalist>
+            <br>
+            <br>
+
+            <label for="gender">Gender:</label>
+            <br>
+            <input type="radio" name="gender" id="male" value="male">
+            <label for="male">Male</label>
+            <br>
+            <input type="radio" name="gender" id="female" value="female">
+            <label for="female">Female</label>
+            <br>
+            <br>
+
+            <label>Skills:</label>
+            <br>
+            <input type="checkbox" id="1" name="skills" value="html">
+            <label for="1">HTML</label>
+            <br>
+            <input type="checkbox" id="2" name="skills" value="css">
+            <label for="2">CSS</label>
+            <br>
+            <input type="checkbox" id="3" name="skills" value="js">
+            <label for="3">JS</label>
+            <br>
+            <br>
+            <br>
+
+            <label for="disabledinput">Disabeld input</label>
+            <input type="text" id="disabledinput" value="You can't edit this" disabled>
+            <br>
+            <br>
+            <label for="readOnly">Readonly input</label>
+            <input type="text" id="readOnly"value="this is readonly input" name="readOnly" readonly>
+            <br>
+            <br>
+            <label for="message">Message:</label>
+            <br>
+            <textarea  name="message" id="message" type="" required placeholder="Write something....."></textarea>
+            <br>
+            <br>
+            <button style="background-color: darkgreen; color: white;border-radius: 5px; border: none; font-size: 13    px;width: 60; height: 30;" >submit</button>
+        </form>
+    </body>
+</html>
